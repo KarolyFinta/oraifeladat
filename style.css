@@ -1,0 +1,128 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    margin: 0;
+}
+
+main {
+    max-width: 1000px;
+    width: 80%;
+    margin: auto;
+    background-color: whitesmoke;
+    color:black;
+    padding: 10px;
+}
+nav {
+    display: grid;
+    grid-template-columns: 1fr 50px;
+    padding: none;
+}
+
+nav p {
+    padding: none;
+}
+nav ul {
+    display:grid;
+    grid-template-columns: 150px 150px 150px ;
+    text-align: center;
+    list-style-type: none;
+    gap: 3px;
+    padding: 0;
+}
+
+nav ul li {
+    background-color: rgba(136, 159, 209, 0.8);
+    
+    
+}
+
+nav ul li a {
+    text-decoration: none;
+    color:rgb(111, 221, 197);
+}
+
+nav ul li:hover {
+    background-color: blueviolet;
+}
+
+/* position */
+
+/* position:static | fixed | sticky | relative | absoulute */
+
+nav {
+    background-color: rgba(119, 136, 153, 0.548);
+    
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
+    
+}
+#szoveg {
+    position: relative; /* az ikszet ehez az elemhez képest helyezi el*/
+    border: 1px solid red;
+    padding: 2px;
+}
+#iksz {
+    color: red;
+    font-weight: bold;
+    font-size: 40px;
+    position:absolute ;
+    top: 0;
+    right: 0;
+}
+
+#bevasarlo {
+    position: relative;
+    font-size: 40px;
+   
+}
+
+#zsir {
+    font-size: 15px;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    border: 1px solid red;
+    border-radius: 3px;
+    position: absolute;
+    top: 6px;
+    right: -5px;
+
+}
+.hohoho {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+}
+.f22 {
+    border: 1px solid grey;
+    border-radius: 5px;
+    position: relative;
+}
+article img {
+    width: 100%;
+
+}
+
+#akcios {
+    position: absolute;
+    font-size: large;
+    color: white;
+    border: 1px solid red;
+    border-radius: 5px;
+    top: 10px;
+    right: 10px;
+    background-color: red;
+}
+
+#csillag {
+    position: absolute;
+
+    bottom: 100px;
+    right: 10px;
+
+}
